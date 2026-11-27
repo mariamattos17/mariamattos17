@@ -3,7 +3,7 @@
 ### IT Support | Desenvolvedora Frontend 
 
 
-- 🔭 Atualmente trabalhando com **Suporte Técnico de N1 e Desenvolvimento Web**
+- 🔭 Atualmente trabalhando com **Suporte Técnico N1 e Desenvolvimento Web**
 
 
 ### 🛠️ Tecnologias e Ferramentas
